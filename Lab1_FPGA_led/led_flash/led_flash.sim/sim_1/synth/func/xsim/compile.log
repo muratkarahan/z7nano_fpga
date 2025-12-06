@@ -1,0 +1,3 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.sim/sim_1/synth/func/xsim/led_flash_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module led_flash
+INFO: [VRFC 10-311] analyzing module glbl

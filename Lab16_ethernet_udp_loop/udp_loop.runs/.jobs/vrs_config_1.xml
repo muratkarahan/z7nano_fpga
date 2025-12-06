@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="fifo_data_synth_1" LaunchDir="F:/Z7-Nano/udp_loop/udp_loop.runs/fifo_data_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="fifo_udp_info_synth_1" LaunchDir="F:/Z7-Nano/udp_loop/udp_loop.runs/fifo_udp_info_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="delay_clock_synth_1" LaunchDir="F:/Z7-Nano/udp_loop/udp_loop.runs/delay_clock_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="ila_udp_eth_loop_synth_1" LaunchDir="F:/Z7-Nano/udp_loop/udp_loop.runs/ila_udp_eth_loop_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_3" LaunchDir="F:/Z7-Nano/udp_loop/udp_loop.runs/synth_3" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="fifo_data_synth_1"/>
+		<Parent Id="fifo_udp_info_synth_1"/>
+		<Parent Id="delay_clock_synth_1"/>
+		<Parent Id="ila_udp_eth_loop_synth_1"/>
+	</Run>
+	<Run Id="impl_3" LaunchDir="F:/Z7-Nano/udp_loop/udp_loop.runs/impl_3" FlowId="Vivado_Implementation" FromStepId="init_design" ToStepId="write_bitstream">
+		<Parent Id="synth_3"/>
+		<Parent Id="fifo_data_synth_1"/>
+		<Parent Id="fifo_udp_info_synth_1"/>
+		<Parent Id="delay_clock_synth_1"/>
+		<Parent Id="ila_udp_eth_loop_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+

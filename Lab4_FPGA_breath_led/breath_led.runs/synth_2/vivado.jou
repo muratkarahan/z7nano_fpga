@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue May 18 17:00:43 2021
+# Process ID: 3108
+# Current directory: E:/demo/Z7_NANO/Z7_NANO_7020/02_FPGA_demo/Lab4_FPGA_breath_led/breath_led.runs/synth_2
+# Command line: vivado.exe -log breath_led.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source breath_led.tcl
+# Log file: E:/demo/Z7_NANO/Z7_NANO_7020/02_FPGA_demo/Lab4_FPGA_breath_led/breath_led.runs/synth_2/breath_led.vds
+# Journal file: E:/demo/Z7_NANO/Z7_NANO_7020/02_FPGA_demo/Lab4_FPGA_breath_led/breath_led.runs/synth_2\vivado.jou
+#-----------------------------------------------------------
+source breath_led.tcl -notrace

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="synth_1" LaunchDir="C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="impl_1" LaunchDir="C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1" FlowId="Vivado_Implementation" FromStepId="init_design" ToStepId="route_design">
+		<Parent Id="synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+		<Parameter Name="general.shortenLongPath" Val="true" Type="bool"/>
+	</Parameters>
+	<ProductInfo Name="vivado"/>
+</Runs>
+

@@ -1,0 +1,7 @@
+set_property SRC_FILE_INFO {cfile:E:/Textbook/MicroPhase/Board_cd/Z7-Nano_R20/Z7-NanoR20-7020-2018.3/04_demo/01_FPGA_demo_7020/Lab2_FPGA_key_led/key_led.srcs/constrs_1/new/top_pin.xdc rfile:../../../key_led.srcs/constrs_1/new/top_pin.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:3 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN N18 [get_ports clk]
+set_property src_info {type:XDC file:1 line:7 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN P14 [get_ports key]
+set_property src_info {type:XDC file:1 line:11 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN R14 [get_ports led]

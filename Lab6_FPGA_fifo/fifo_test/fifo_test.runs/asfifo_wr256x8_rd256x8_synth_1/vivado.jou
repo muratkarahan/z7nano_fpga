@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Feb  5 00:24:50 2025
+# Process ID: 1224
+# Current directory: C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab6_FPGA_fifo/fifo_test/fifo_test.runs/asfifo_wr256x8_rd256x8_synth_1
+# Command line: vivado.exe -log asfifo_wr256x8_rd256x8.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source asfifo_wr256x8_rd256x8.tcl
+# Log file: C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab6_FPGA_fifo/fifo_test/fifo_test.runs/asfifo_wr256x8_rd256x8_synth_1/asfifo_wr256x8_rd256x8.vds
+# Journal file: C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab6_FPGA_fifo/fifo_test/fifo_test.runs/asfifo_wr256x8_rd256x8_synth_1\vivado.jou
+# Running On        :murat
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency     :2496 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16717 MB
+# Swap memory       :11274 MB
+# Total Virtual     :27991 MB
+# Available Virtual :4392 MB
+#-----------------------------------------------------------
+source asfifo_wr256x8_rd256x8.tcl -notrace

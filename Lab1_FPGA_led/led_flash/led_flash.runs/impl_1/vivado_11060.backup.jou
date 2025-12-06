@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Feb  5 00:28:30 2025
+# Process ID: 11060
+# Current directory: C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1
+# Command line: vivado.exe -log led_flash.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source led_flash.tcl -notrace
+# Log file: C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1/led_flash.vdi
+# Journal file: C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1\vivado.jou
+# Running On        :murat
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency     :2496 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16717 MB
+# Swap memory       :12370 MB
+# Total Virtual     :29087 MB
+# Available Virtual :5871 MB
+#-----------------------------------------------------------
+source led_flash.tcl -notrace

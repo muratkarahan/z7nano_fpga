@@ -1,0 +1,131 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Feb  5 00:23:19 2025
+# Process ID: 16576
+# Current directory: C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab6_FPGA_fifo/fifo_test
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13904 C:\FPGA_PROJS\MICROPHASE\Z7-NanoR20-7020-2018.3\Z7-NanoR20-7020-2018.3\03_demo\01_FPGA_demo\01_FPGA_demo_7020\Lab6_FPGA_fifo\fifo_test\fifo_test.xpr
+# Log file: C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab6_FPGA_fifo/fifo_test/vivado.log
+# Journal file: C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab6_FPGA_fifo/fifo_test\vivado.jou
+# Running On        :murat
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency     :2496 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16717 MB
+# Swap memory       :11274 MB
+# Total Virtual     :27991 MB
+# Available Virtual :5602 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab6_FPGA_fifo/fifo_test/fifo_test.xpr
+upgrade_project -migrate_output_products
+update_compile_order -fileset sources_1
+report_ip_status -name ip_status 
+launch_runs impl_1 -jobs 6
+wait_on_run impl_1
+close_project
+open_project C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.xpr
+upgrade_project -migrate_output_products
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -jobs 6
+wait_on_run impl_1
+launch_simulation -mode post-synthesis -type functional
+source led_flash.tcl
+run all
+run 10 us
+run 10 us
+run 10 us
+current_wave_config {Untitled 1}
+add_wave {{/led_flash}} 
+run all
+run all
+run all
+run 10 ms
+run 10 ms
+launch_simulation
+source led_flash.tcl
+run 10 ms
+run 10 ms
+run 10 ms
+run 10 ms
+run 10 ms
+run 10 ms
+run 10 ms
+run 10 ms
+run all
+current_wave_config {Untitled 2}
+add_wave {{/glbl/PLL_LOCKG}} 
+close_sim
+close_sim
+launch_simulation -mode post-implementation -type timing
+source led_flash.tcl
+launch_runs impl_1 -to_step write_bitstream -jobs 6
+wait_on_run impl_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+current_hw_device [get_hw_devices xc7z010_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z010_1] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7z010_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z010_1]
+set_property PROGRAM.FILE {C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1/led_flash.bit} [get_hw_devices xc7z010_1]
+program_hw_devices [get_hw_devices xc7z010_1]
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7z010_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z010_1]
+set_property PROGRAM.FILE {C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1/led_flash.bit} [get_hw_devices xc7z010_1]
+program_hw_devices [get_hw_devices xc7z010_1]
+copy_run -name synth_1_copy_1 [get_runs synth_1] 
+set_property part xc7z010clg400-1 [current_project]
+current_design synth_1
+close_design
+open_run synth_1 -name synth_1
+reset_run synth_1
+launch_runs impl_1 -jobs 6
+wait_on_run impl_1
+refresh_design
+launch_runs impl_1 -to_step write_bitstream -jobs 6
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7z010_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z010_1]
+set_property PROGRAM.FILE {C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1/led_flash.bit} [get_hw_devices xc7z010_1]
+program_hw_devices [get_hw_devices xc7z010_1]
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+close_hw_target {localhost:3121/xilinx_tcf/Digilent/210241086483}
+refresh_hw_server {localhost:3121}
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1/led_flash.bit} [get_hw_devices xc7z010_1]
+current_hw_device [get_hw_devices xc7z010_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z010_1] 0]
+close_hw_target {localhost:3121/xilinx_tcf/Digilent/210241086483}
+refresh_hw_server {localhost:3121}
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1/led_flash.bit} [get_hw_devices xc7z010_1]
+current_hw_device [get_hw_devices xc7z010_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z010_1] 0]
+close_hw_target {localhost:3121/xilinx_tcf/Digilent/210241086483}
+open_hw_target {localhost:3121/xilinx_tcf/Digilent/210370A93291A}
+set_property PROGRAM.FILE {C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1/led_flash.bit} [get_hw_devices xc7z010_1_1]
+current_hw_device [get_hw_devices xc7z010_1_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z010_1_1] 0]
+close_hw_target {localhost:3121/xilinx_tcf/Digilent/210370A93291A}
+open_hw_target {localhost:3121/xilinx_tcf/Digilent/210241086483}
+set_property PROGRAM.FILE {C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1/led_flash.bit} [get_hw_devices xc7z010_1]
+current_hw_device [get_hw_devices xc7z010_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z010_1] 0]
+close_hw_target {localhost:3121/xilinx_tcf/Digilent/210241086483}
+open_hw_target {localhost:3121/xilinx_tcf/Digilent/210370A93291A}
+set_property PROGRAM.FILE {C:/FPGA_PROJS/MICROPHASE/Z7-NanoR20-7020-2018.3/Z7-NanoR20-7020-2018.3/03_demo/01_FPGA_demo/01_FPGA_demo_7020/Lab1_FPGA_led/led_flash/led_flash.runs/impl_1/led_flash.bit} [get_hw_devices xc7z010_1_1]
+current_hw_device [get_hw_devices xc7z010_1_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z010_1_1] 0]
+close_sim

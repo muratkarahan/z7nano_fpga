@@ -1,0 +1,692 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Apr  3 14:22:59 2023
+# Process ID: 21500
+# Current directory: F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3
+# Command line: vivado.exe -log adda_hdmi_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source adda_hdmi_top.tcl
+# Log file: F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/adda_hdmi_top.vds
+# Journal file: F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3\vivado.jou
+#-----------------------------------------------------------
+source adda_hdmi_top.tcl -notrace
+Command: synth_design -top adda_hdmi_top -part xc7z020clg400-2
+Starting synth_design
+WARNING: [Vivado_Tcl 4-393] The 'Synthesis' target of the following IPs are stale, please generate the output products using the generate_target or synth_ip command before running synth_design.
+F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/dpram_8x1024/dpram_8x1024.xci
+F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/rom8x1024/rom8x1024.xci
+F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/hdmi_clock/hdmi_clock.xci
+F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/clock/clock.xci
+
+WARNING: [Vivado_Tcl 4-393] The 'Implementation' target of the following IPs are stale, please generate the output products using the generate_target or synth_ip command before running synth_design.
+F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/hdmi_clock/hdmi_clock.xci
+F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/clock/clock.xci
+
+INFO: [IP_Flow 19-2162] IP 'dpram_8x1024' is locked:
+* Current project part 'xc7z020clg400-2' and the part 'xc7z010clg400-1' used to customize the IP 'dpram_8x1024' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+INFO: [IP_Flow 19-2162] IP 'rom8x1024' is locked:
+* Current project part 'xc7z020clg400-2' and the part 'xc7z010clg400-1' used to customize the IP 'rom8x1024' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+INFO: [IP_Flow 19-2162] IP 'hdmi_clock' is locked:
+* Current project part 'xc7z020clg400-2' and the part 'xc7z010clg400-1' used to customize the IP 'hdmi_clock' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+INFO: [IP_Flow 19-2162] IP 'clock' is locked:
+* Current project part 'xc7z020clg400-2' and the part 'xc7z010clg400-1' used to customize the IP 'clock' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 16312 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 471.367 ; gain = 99.352
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'adda_hdmi_top' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/adda_top.v:46]
+INFO: [Synth 8-6157] synthesizing module 'clock' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/.Xil/Vivado-21500-DESKTOP-HBA0QMH/realtime/clock_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'clock' (1#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/.Xil/Vivado-21500-DESKTOP-HBA0QMH/realtime/clock_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_clock' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/.Xil/Vivado-21500-DESKTOP-HBA0QMH/realtime/hdmi_clock_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_clock' (2#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/.Xil/Vivado-21500-DESKTOP-HBA0QMH/realtime/hdmi_clock_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'gen_wave_data' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/gen_wave_data.v:45]
+INFO: [Synth 8-6157] synthesizing module 'rom8x1024' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/.Xil/Vivado-21500-DESKTOP-HBA0QMH/realtime/rom8x1024_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rom8x1024' (3#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/.Xil/Vivado-21500-DESKTOP-HBA0QMH/realtime/rom8x1024_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'gen_wave_data' (4#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/gen_wave_data.v:45]
+INFO: [Synth 8-6157] synthesizing module 'wave_mix' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/wave_mix.v:45]
+	Parameter IDLE bound to: 3'b001 
+	Parameter CAPTURE bound to: 3'b010 
+	Parameter WAIT bound to: 3'b100 
+	Parameter WAIT_MAX bound to: 4000000 - type: integer 
+	Parameter DATA_MAX bound to: 1023 - type: integer 
+	Parameter ADDR_MAX bound to: 1023 - type: integer 
+	Parameter AMP_DATA bound to: 255 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'dpram_8x1024' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/.Xil/Vivado-21500-DESKTOP-HBA0QMH/realtime/dpram_8x1024_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'dpram_8x1024' (5#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/.Xil/Vivado-21500-DESKTOP-HBA0QMH/realtime/dpram_8x1024_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_background' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/hdmi_background.v:45]
+	Parameter H_TOTAL bound to: 2199 - type: integer 
+	Parameter H_SYNC bound to: 43 - type: integer 
+	Parameter H_START bound to: 189 - type: integer 
+	Parameter H_END bound to: 2109 - type: integer 
+	Parameter V_TOTAL bound to: 1124 - type: integer 
+	Parameter V_SYNC bound to: 4 - type: integer 
+	Parameter V_START bound to: 40 - type: integer 
+	Parameter V_END bound to: 1120 - type: integer 
+	Parameter WINDOW_X bound to: 1024 - type: integer 
+	Parameter WINDOW_Y bound to: 256 - type: integer 
+	Parameter WAVE_BOUNDRY_U bound to: 452 - type: integer 
+	Parameter WAVE_BOUNDRY_L bound to: 637 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_background' (6#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/hdmi_background.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'wave_mix' (7#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/wave_mix.v:45]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_trans' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/hdmi_trans.v:44]
+INFO: [Synth 8-6157] synthesizing module 'encode' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:46]
+	Parameter CTRLTOKEN0 bound to: 10'b1101010100 
+	Parameter CTRLTOKEN1 bound to: 10'b0010101011 
+	Parameter CTRLTOKEN2 bound to: 10'b0101010100 
+	Parameter CTRLTOKEN3 bound to: 10'b1010101011 
+INFO: [Synth 8-6155] done synthesizing module 'encode' (8#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:46]
+INFO: [Synth 8-6157] synthesizing module 'parallel_to_serial' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/parallel_to_serial.v:44]
+INFO: [Synth 8-6157] synthesizing module 'OBUFDS' [D:/Xilinx/Vivado/2018.3/scripts/rt/data/unisim_comp.v:28244]
+	Parameter CAPACITANCE bound to: DONT_CARE - type: string 
+	Parameter IOSTANDARD bound to: DEFAULT - type: string 
+	Parameter SLEW bound to: SLOW - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'OBUFDS' (9#1) [D:/Xilinx/Vivado/2018.3/scripts/rt/data/unisim_comp.v:28244]
+INFO: [Synth 8-6157] synthesizing module 'OSERDESE2' [D:/Xilinx/Vivado/2018.3/scripts/rt/data/unisim_comp.v:32215]
+	Parameter DATA_RATE_OQ bound to: DDR - type: string 
+	Parameter DATA_RATE_TQ bound to: SDR - type: string 
+	Parameter DATA_WIDTH bound to: 10 - type: integer 
+	Parameter INIT_OQ bound to: 1'b0 
+	Parameter INIT_TQ bound to: 1'b0 
+	Parameter IS_CLKDIV_INVERTED bound to: 1'b0 
+	Parameter IS_CLK_INVERTED bound to: 1'b0 
+	Parameter IS_D1_INVERTED bound to: 1'b0 
+	Parameter IS_D2_INVERTED bound to: 1'b0 
+	Parameter IS_D3_INVERTED bound to: 1'b0 
+	Parameter IS_D4_INVERTED bound to: 1'b0 
+	Parameter IS_D5_INVERTED bound to: 1'b0 
+	Parameter IS_D6_INVERTED bound to: 1'b0 
+	Parameter IS_D7_INVERTED bound to: 1'b0 
+	Parameter IS_D8_INVERTED bound to: 1'b0 
+	Parameter IS_T1_INVERTED bound to: 1'b0 
+	Parameter IS_T2_INVERTED bound to: 1'b0 
+	Parameter IS_T3_INVERTED bound to: 1'b0 
+	Parameter IS_T4_INVERTED bound to: 1'b0 
+	Parameter SERDES_MODE bound to: MASTER - type: string 
+	Parameter SRVAL_OQ bound to: 1'b0 
+	Parameter SRVAL_TQ bound to: 1'b0 
+	Parameter TBYTE_CTL bound to: FALSE - type: string 
+	Parameter TBYTE_SRC bound to: FALSE - type: string 
+	Parameter TRISTATE_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'OSERDESE2' (10#1) [D:/Xilinx/Vivado/2018.3/scripts/rt/data/unisim_comp.v:32215]
+INFO: [Synth 8-6157] synthesizing module 'OSERDESE2__parameterized0' [D:/Xilinx/Vivado/2018.3/scripts/rt/data/unisim_comp.v:32215]
+	Parameter DATA_RATE_OQ bound to: DDR - type: string 
+	Parameter DATA_RATE_TQ bound to: SDR - type: string 
+	Parameter DATA_WIDTH bound to: 10 - type: integer 
+	Parameter INIT_OQ bound to: 1'b0 
+	Parameter INIT_TQ bound to: 1'b0 
+	Parameter IS_CLKDIV_INVERTED bound to: 1'b0 
+	Parameter IS_CLK_INVERTED bound to: 1'b0 
+	Parameter IS_D1_INVERTED bound to: 1'b0 
+	Parameter IS_D2_INVERTED bound to: 1'b0 
+	Parameter IS_D3_INVERTED bound to: 1'b0 
+	Parameter IS_D4_INVERTED bound to: 1'b0 
+	Parameter IS_D5_INVERTED bound to: 1'b0 
+	Parameter IS_D6_INVERTED bound to: 1'b0 
+	Parameter IS_D7_INVERTED bound to: 1'b0 
+	Parameter IS_D8_INVERTED bound to: 1'b0 
+	Parameter IS_T1_INVERTED bound to: 1'b0 
+	Parameter IS_T2_INVERTED bound to: 1'b0 
+	Parameter IS_T3_INVERTED bound to: 1'b0 
+	Parameter IS_T4_INVERTED bound to: 1'b0 
+	Parameter SERDES_MODE bound to: SLAVE - type: string 
+	Parameter SRVAL_OQ bound to: 1'b0 
+	Parameter SRVAL_TQ bound to: 1'b0 
+	Parameter TBYTE_CTL bound to: FALSE - type: string 
+	Parameter TBYTE_SRC bound to: FALSE - type: string 
+	Parameter TRISTATE_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'OSERDESE2__parameterized0' (10#1) [D:/Xilinx/Vivado/2018.3/scripts/rt/data/unisim_comp.v:32215]
+INFO: [Synth 8-6155] done synthesizing module 'parallel_to_serial' (11#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/parallel_to_serial.v:44]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_trans' (12#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/hdmi_trans.v:44]
+INFO: [Synth 8-6155] done synthesizing module 'adda_hdmi_top' (13#1) [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/adda_top.v:46]
+WARNING: [Synth 8-3917] design adda_hdmi_top has port ad_pd driven by constant 0
+WARNING: [Synth 8-3917] design adda_hdmi_top has port da_pd driven by constant 0
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 528.090 ; gain = 156.074
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 528.090 ; gain = 156.074
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 528.090 ; gain = 156.074
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Device 21-403] Loading part xc7z020clg400-2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/dpram_8x1024/dpram_8x1024/dpram_8x1024_in_context.xdc] for cell 'inst_wave_mix/inst_ram'
+Finished Parsing XDC File [f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/dpram_8x1024/dpram_8x1024/dpram_8x1024_in_context.xdc] for cell 'inst_wave_mix/inst_ram'
+Parsing XDC File [f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/rom8x1024/rom8x1024/rom8x1024_in_context.xdc] for cell 'inst_gen_wave_data/inst_rom8x1024'
+Finished Parsing XDC File [f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/rom8x1024/rom8x1024/rom8x1024_in_context.xdc] for cell 'inst_gen_wave_data/inst_rom8x1024'
+Parsing XDC File [f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/hdmi_clock/hdmi_clock/hdmi_clock_in_context.xdc] for cell 'inst_hdmi_clock'
+Finished Parsing XDC File [f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/hdmi_clock/hdmi_clock/hdmi_clock_in_context.xdc] for cell 'inst_hdmi_clock'
+Parsing XDC File [f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/clock/clock/clock_in_context.xdc] for cell 'inst_clock'
+Finished Parsing XDC File [f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/clock/clock/clock_in_context.xdc] for cell 'inst_clock'
+Parsing XDC File [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/constrs_1/new/top_pin.xdc]
+WARNING: [Constraints 18-619] A clock with name 'clk' already exists, overwriting the previous clock with the same name. [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/constrs_1/new/top_pin.xdc:2]
+Finished Parsing XDC File [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/constrs_1/new/top_pin.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/constrs_1/new/top_pin.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/adda_hdmi_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/adda_hdmi_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/dont_touch.xdc]
+Finished Parsing XDC File [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/dont_touch.xdc]
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 892.918 ; gain = 0.000
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 892.918 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  OBUFDS => OBUFDS: 4 instances
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 892.918 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 892.918 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'inst_wave_mix/inst_ram' at clock pin 'clkb' is different from the actual clock period '6.737', this can lead to different synthesis results.
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 892.918 ; gain = 520.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 892.918 ; gain = 520.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for clk. (constraint file  f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/clock/clock/clock_in_context.xdc, line 4).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for clk. (constraint file  f:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/ip/clock/clock/clock_in_context.xdc, line 5).
+Applied set_property DONT_TOUCH = true for inst_wave_mix/inst_ram. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for inst_gen_wave_data/inst_rom8x1024. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for inst_hdmi_clock. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for inst_clock. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 892.918 ; gain = 520.902
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "cnt_v" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "x_vld" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "x_vld" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "y_vld" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "y_vld" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rd_ram_en_r" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rd_ram_en_r" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'wave_mix'
+INFO: [Synth 8-5545] ROM "timer" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5544] ROM "timer" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5545] ROM "state" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:162]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                    IDLE |                              001 |                              001
+                 CAPTURE |                              010 |                              010
+                    WAIT |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'state_reg' in module 'wave_mix'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 892.918 ; gain = 520.902
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input     13 Bit       Adders := 3     
+	   2 Input     10 Bit       Adders := 3     
+	   5 Input      5 Bit       Adders := 6     
+	   4 Input      5 Bit       Adders := 3     
+	   8 Input      4 Bit       Adders := 6     
+	   2 Input      4 Bit       Adders := 3     
++---XORs : 
+	   2 Input      1 Bit         XORs := 42    
++---Registers : 
+	               32 Bit    Registers := 1     
+	               24 Bit    Registers := 2     
+	               13 Bit    Registers := 3     
+	               10 Bit    Registers := 6     
+	                9 Bit    Registers := 3     
+	                8 Bit    Registers := 3     
+	                5 Bit    Registers := 3     
+	                4 Bit    Registers := 9     
+	                1 Bit    Registers := 25    
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+	   2 Input     24 Bit        Muxes := 4     
+	   3 Input     16 Bit        Muxes := 1     
+	   2 Input     13 Bit        Muxes := 3     
+	   5 Input     10 Bit        Muxes := 3     
+	   2 Input     10 Bit        Muxes := 6     
+	   2 Input      9 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 3     
+	   2 Input      5 Bit        Muxes := 12    
+	   2 Input      4 Bit        Muxes := 3     
+	   4 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 38    
+	   3 Input      1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module gen_wave_data 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
++---Registers : 
+	               10 Bit    Registers := 1     
+Module hdmi_background 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     13 Bit       Adders := 3     
++---Registers : 
+	               24 Bit    Registers := 1     
+	               13 Bit    Registers := 3     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     24 Bit        Muxes := 1     
+	   3 Input     16 Bit        Muxes := 1     
+	   2 Input     13 Bit        Muxes := 3     
+	   2 Input      9 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 10    
+	   3 Input      1 Bit        Muxes := 4     
+Module wave_mix 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input     10 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 1     
+	               24 Bit    Registers := 1     
+	               10 Bit    Registers := 2     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+	   2 Input     24 Bit        Muxes := 3     
+	   4 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 7     
+Module encode 
+Detailed RTL Component Info : 
++---Adders : 
+	   5 Input      5 Bit       Adders := 2     
+	   4 Input      5 Bit       Adders := 1     
+	   8 Input      4 Bit       Adders := 2     
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 14    
++---Registers : 
+	               10 Bit    Registers := 1     
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 3     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   5 Input     10 Bit        Muxes := 1     
+	   2 Input     10 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 4     
+	   2 Input      4 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_r/c1_q_reg' into 'inst_hdmi_trans/inst_encode_chn_r/c0_q_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:141]
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_r/c1_reg_reg' into 'inst_hdmi_trans/inst_encode_chn_r/c0_reg_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:142]
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_g/de_q_reg' into 'inst_hdmi_trans/inst_encode_chn_r/de_q_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:136]
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_g/de_reg_reg' into 'inst_hdmi_trans/inst_encode_chn_r/de_reg_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:137]
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_g/c0_q_reg' into 'inst_hdmi_trans/inst_encode_chn_r/c0_q_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:139]
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_g/c0_reg_reg' into 'inst_hdmi_trans/inst_encode_chn_r/c0_reg_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:140]
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_g/c1_q_reg' into 'inst_hdmi_trans/inst_encode_chn_r/c0_q_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:141]
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_g/c1_reg_reg' into 'inst_hdmi_trans/inst_encode_chn_r/c0_reg_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:142]
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_b/de_q_reg' into 'inst_hdmi_trans/inst_encode_chn_r/de_q_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:136]
+INFO: [Synth 8-4471] merging register 'inst_hdmi_trans/inst_encode_chn_b/de_reg_reg' into 'inst_hdmi_trans/inst_encode_chn_r/de_reg_reg' [F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.srcs/sources_1/new/encode.v:137]
+INFO: [Synth 8-5546] ROM "inst_wave_mix/inst_hdmi_background/cnt_v" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "p_0_out" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "inst_wave_mix/inst_hdmi_background/y_vld" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "inst_wave_mix/inst_hdmi_background/x_vld" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "inst_wave_mix/inst_hdmi_background/rd_ram_en_r" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5545] ROM "inst_wave_mix/timer" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+WARNING: [Synth 8-3917] design adda_hdmi_top has port ad_pd driven by constant 0
+WARNING: [Synth 8-3917] design adda_hdmi_top has port da_pd driven by constant 0
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[7]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[6]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[4]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[5]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[3]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[2]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[1]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[15]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[14]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[14]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[12]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[13]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[11]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[11]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[10]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[9]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[8]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[23]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[22]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[22]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[21]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[20]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[21]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[21]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[19]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[19]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[18]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[18]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[17]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[17]' (FDR) to 'inst_wave_mix/inst_hdmi_background/hdmi_td_reg[16]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst_wave_mix/inst_hdmi_background/hdmi_td_reg[16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst_hdmi_trans/inst_encode_chn_r/c0_q_reg )
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n0q_m_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/n0q_m_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n1q_m_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/n0q_m_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/n1q_m_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/c0_reg_reg' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/c0_q_reg'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[7]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[6]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[4]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[5]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[3]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[2]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[1]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[15]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[14]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[14]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[12]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[12]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[13]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[11]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[11]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[10]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[9]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[8]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[23]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[22]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[22]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[20]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[20]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[21]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[21]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[19]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[19]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[18]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[18]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[17]'
+INFO: [Synth 8-3886] merging instance 'inst_wave_mix/hdmi_td_r_reg[17]' (FD) to 'inst_wave_mix/hdmi_td_r_reg[16]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[7]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[6]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[5]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[4]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[3]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[2]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[1]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[7]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[6]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[5]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[4]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[3]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[2]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[1]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[7]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[6]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[5]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[4]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[3]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[2]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[1]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst_hdmi_trans/inst_encode_chn_r/c0_q_reg )
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n1d_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1d_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/c0_q_reg' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1d_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n1d_reg[3]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/din_q_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n1d_reg[1]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1d_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n1d_reg[2]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n1d_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/n1d_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n1d_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/n1d_reg[3]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/din_q_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/n1d_reg[1]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n1d_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/n1d_reg[2]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/n1d_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/n1d_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/n1d_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/n1d_reg[3]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/din_q_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/n1d_reg[1]' (FD) to 'inst_hdmi_trans/inst_encode_chn_r/n1d_reg[2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst_hdmi_trans/inst_encode_chn_r/n1d_reg[2] )
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n0q_m_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/n1d_reg[2]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n0q_m_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/n1q_m_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n0q_m_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_r/n1q_m_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n0q_m_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/q_m_reg_reg[7]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/q_m_reg_reg[6]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/q_m_reg_reg[5]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/q_m_reg_reg[4]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/q_m_reg_reg[3]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/q_m_reg_reg[2]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/q_m_reg_reg[1]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/q_m_reg_reg[0]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n0q_m_reg[1]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n0q_m_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[1]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n0q_m_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n0q_m_reg[2]' (FD) to 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_b/n1q_m_reg[2]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n0q_m_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/q_m_reg_reg[7]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/q_m_reg_reg[6]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/q_m_reg_reg[5]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/q_m_reg_reg[4]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n1q_m_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst_hdmi_trans/inst_encode_chn_g/q_m_reg_reg[3]' (FD) to 'inst_hdmi_trans/inst_encode_chn_g/n1q_m_reg[3]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst_hdmi_trans/inst_encode_chn_r/n1q_m_reg[2] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 892.918 ; gain = 520.902
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5578] Moved timing constraint from pin 'inst_hdmi_clock/clk_in1' to pin 'inst_clock/bbstub_clk_out1/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'inst_hdmi_clock/clk_out1' to pin 'inst_hdmi_clock/bbstub_clk_out1/O'
+INFO: [Synth 8-5783] Moving clock source from hierarchical pin 'inst_hdmi_clock/clk_in1' to 'i_3/inst_gen_wave_data/rom_addr_reg[0]/C'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'inst_hdmi_clock/clk_out2' to pin 'inst_hdmi_clock/bbstub_clk_out2/O'
+INFO: [Synth 8-5783] Moving clock source from hierarchical pin 'inst_hdmi_clock/clk_in1' to 'i_3/inst_gen_wave_data/rom_addr_reg[0]/C'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'inst_clock/clk_out1' to pin 'inst_clock/bbstub_clk_out1/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'inst_clock/clk_out2' to pin 'inst_clock/bbstub_clk_out2/O'
+WARNING: [Synth 8-565] redefining clock 'clk'
+INFO: [Synth 8-5819] Moved 5 constraints on hierarchical pins to their respective driving/loading pins
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 892.918 ; gain = 520.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 911.422 ; gain = 539.406
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 913.422 ; gain = 541.406
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 913.422 ; gain = 541.406
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 913.422 ; gain = 541.406
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 913.422 ; gain = 541.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 913.422 ; gain = 541.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 913.422 ; gain = 541.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 913.422 ; gain = 541.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |clock         |         1|
+|2     |hdmi_clock    |         1|
+|3     |rom8x1024     |         1|
+|4     |dpram_8x1024  |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+-------------+------+
+|      |Cell         |Count |
++------+-------------+------+
+|1     |clock        |     1|
+|2     |dpram_8x1024 |     1|
+|3     |hdmi_clock   |     1|
+|4     |rom8x1024    |     1|
+|5     |CARRY4       |    29|
+|6     |LUT1         |    19|
+|7     |LUT2         |    44|
+|8     |LUT3         |    20|
+|9     |LUT4         |    48|
+|10    |LUT5         |    53|
+|11    |LUT6         |    77|
+|12    |OSERDESE2    |     4|
+|13    |OSERDESE2_1  |     4|
+|14    |FDCE         |    24|
+|15    |FDRE         |   159|
+|16    |IBUF         |     8|
+|17    |OBUF         |    12|
+|18    |OBUFDS       |     4|
++------+-------------+------+
+
+Report Instance Areas: 
++------+----------------------------------+---------------------+------+
+|      |Instance                          |Module               |Cells |
++------+----------------------------------+---------------------+------+
+|1     |top                               |                     |   527|
+|2     |  inst_gen_wave_data              |gen_wave_data        |    29|
+|3     |  inst_hdmi_trans                 |hdmi_trans           |   117|
+|4     |    inst_encode_chn_b             |encode               |    38|
+|5     |    inst_encode_chn_g             |encode_0             |    33|
+|6     |    inst_encode_chn_r             |encode_1             |    34|
+|7     |    inst_parallel_to_serial_chn_b |parallel_to_serial   |     3|
+|8     |    inst_parallel_to_serial_chn_g |parallel_to_serial_2 |     3|
+|9     |    inst_parallel_to_serial_chn_r |parallel_to_serial_3 |     3|
+|10    |    inst_parallel_to_serial_clk   |parallel_to_serial_4 |     3|
+|11    |  inst_wave_mix                   |wave_mix             |   355|
+|12    |    inst_hdmi_background          |hdmi_background      |   179|
++------+----------------------------------+---------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 913.422 ; gain = 541.406
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 3 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 913.422 ; gain = 176.578
+Synthesis Optimization Complete : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 913.422 ; gain = 541.406
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 33 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 913.422 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS, OBUFDS): 4 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+190 Infos, 9 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 913.422 ; gain = 552.930
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.collectionResultDisplayLimit
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 913.422 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'F:/my_space/Z7_nano/Lab15_FPGA_adda_hdmi/adda_hdmi.runs/synth_3/adda_hdmi_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file adda_hdmi_top_utilization_synth.rpt -pb adda_hdmi_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Apr  3 14:23:29 2023...
